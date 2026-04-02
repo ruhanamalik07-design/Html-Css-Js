@@ -1,9 +1,10 @@
 body {
     font-family: Arial, sans-serif;
     padding: 20px;
-    background-color: white;
     color: black;
     transition: 0.3s;
+     background-color: rgb(144, 172, 193);
+
 }
 
 section {
@@ -18,6 +19,6 @@ button {
 
 /* Dark mode class */
 .dark-mode {
-    background-color: #222;
+    background-color: #000000;
     color: white;
 }
